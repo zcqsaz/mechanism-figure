@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术机制图"
+  short_description: "与 Gemini 协同设计科研机制图，分件制作、组合标注并核验科学关系"
+  default_prompt: "请用 $mechanism-figure 和 Gemini 讨论这张学术机制图，先明确它要解释的现象、证据和最容易误读的地方，再按我指定的范围完成。"
